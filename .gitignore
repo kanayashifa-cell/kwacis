@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Streamlit
+.streamlit/
+
+# Virtual environments
+venv/
+env/
+.env
+
+# Backup files
+kwacis_app_backup.py
+*.bak
+
+# Temporary extraction files
+*.zip
+*_ext/
+notulensi.txt
+proposed.txt
